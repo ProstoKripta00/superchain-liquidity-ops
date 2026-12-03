@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T03:56:13.871Z",
+  "generatedAt": "2026-12-03T08:39:38.955Z",
   "product": "Superchain Liquidity Ops",
   "snapshotVersion": 1,
   "degraded": false,
@@ -11,10 +11,10 @@
     "sourceIssues": 0
   },
   "metrics": {
-    "totalVolume30dUsd": 32155856875.61,
-    "totalFees30dUsd": 21171982.069999997,
+    "totalVolume30dUsd": 32178093893.490005,
+    "totalFees30dUsd": 21160813.08,
     "readyProtocols": 2,
-    "watchMarkets": 20
+    "watchMarkets": 24
   },
   "files": {
     "manifest": "manifest.json",
