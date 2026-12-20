@@ -10,14 +10,14 @@
       "Zora"
     ],
     "marketCount": 9,
-    "volume30dUsd": 9420745802.03,
-    "fees30dUsd": 14606000,
-    "feeToVolume30dPct": 0.15504080363629671,
-    "weightedChange7dPct": 5.609316404887922,
+    "volume30dUsd": 9232249449.570002,
+    "fees30dUsd": 14544865.04,
+    "feeToVolume30dPct": 0.1575441079603567,
+    "weightedChange7dPct": 87.67309642116778,
     "strongMarkets": 6,
-    "watchMarkets": 1,
-    "atRiskMarkets": 2,
-    "score": 96,
+    "watchMarkets": 0,
+    "atRiskMarkets": 3,
+    "score": 98,
     "confidence": 100,
     "status": "Ready for report",
     "sourceUrls": [
@@ -25,7 +25,7 @@
       "https://defillama.com/protocol/uniswap-v4",
       "https://defillama.com/protocol/uniswap-v2"
     ],
-    "updatedAt": "2026-12-19T12:56:07.960Z"
+    "updatedAt": "2026-12-20T13:01:01.239Z"
   },
   {
     "id": "velodrome",
@@ -37,13 +37,13 @@
       "Unichain"
     ],
     "marketCount": 5,
-    "volume30dUsd": 13108816.09,
-    "fees30dUsd": 9350.289999999999,
-    "feeToVolume30dPct": 0.07132825676860953,
-    "weightedChange7dPct": 87.84925732325992,
-    "strongMarkets": 2,
+    "volume30dUsd": 12980932.879999999,
+    "fees30dUsd": 9404.960000000001,
+    "feeToVolume30dPct": 0.07245211177765525,
+    "weightedChange7dPct": 33.450869024260754,
+    "strongMarkets": 1,
     "watchMarkets": 0,
-    "atRiskMarkets": 3,
+    "atRiskMarkets": 4,
     "score": 75,
     "confidence": 100,
     "status": "Ready for report",
@@ -51,7 +51,7 @@
       "https://defillama.com/protocol/velodrome-v3",
       "https://defillama.com/protocol/velodrome-v2"
     ],
-    "updatedAt": "2026-12-19T12:56:07.960Z"
+    "updatedAt": "2026-12-20T13:01:01.239Z"
   },
   {
     "id": "aerodrome",
@@ -61,10 +61,10 @@
       "Base"
     ],
     "marketCount": 1,
-    "volume30dUsd": 2063762548,
-    "fees30dUsd": 663940,
-    "feeToVolume30dPct": 0.032171336796640033,
-    "weightedChange7dPct": 111.78,
+    "volume30dUsd": 1958669471,
+    "fees30dUsd": 656466,
+    "feeToVolume30dPct": 0.033515915253676816,
+    "weightedChange7dPct": 54.95,
     "strongMarkets": 1,
     "watchMarkets": 0,
     "atRiskMarkets": 0,
@@ -74,7 +74,7 @@
     "sourceUrls": [
       "https://defillama.com/protocol/aerodrome-slipstream"
     ],
-    "updatedAt": "2026-12-19T12:56:07.960Z"
+    "updatedAt": "2026-12-20T13:01:01.239Z"
   },
   {
     "id": "pancakeswap",
@@ -84,20 +84,20 @@
       "Base"
     ],
     "marketCount": 1,
-    "volume30dUsd": 2451552956,
-    "fees30dUsd": 350021,
-    "feeToVolume30dPct": 0.01427752148463074,
-    "weightedChange7dPct": 11.67,
+    "volume30dUsd": 2391111555,
+    "fees30dUsd": 343692,
+    "feeToVolume30dPct": 0.01437373339112152,
+    "weightedChange7dPct": 45.33,
     "strongMarkets": 1,
     "watchMarkets": 0,
     "atRiskMarkets": 0,
-    "score": 69,
+    "score": 72,
     "confidence": 55,
-    "status": "Monitor",
+    "status": "Ready for report",
     "sourceUrls": [
       "https://defillama.com/protocol/pancakeswap-amm-v3"
     ],
-    "updatedAt": "2026-12-19T12:56:07.960Z"
+    "updatedAt": "2026-12-20T13:01:01.239Z"
   },
   {
     "id": "curve",
@@ -108,20 +108,20 @@
       "Unichain"
     ],
     "marketCount": 2,
-    "volume30dUsd": 7804945.01,
-    "fees30dUsd": 2115.82,
-    "feeToVolume30dPct": 0.027108711173353936,
-    "weightedChange7dPct": 2.2176053824112723,
-    "strongMarkets": 1,
-    "watchMarkets": 0,
+    "volume30dUsd": 7772060.13,
+    "fees30dUsd": 2105.72,
+    "feeToVolume30dPct": 0.027093459967865684,
+    "weightedChange7dPct": -9.1420001404441,
+    "strongMarkets": 0,
+    "watchMarkets": 1,
     "atRiskMarkets": 1,
-    "score": 59,
+    "score": 57,
     "confidence": 75,
     "status": "Monitor",
     "sourceUrls": [
       "https://defillama.com/protocol/curve-dex"
     ],
-    "updatedAt": "2026-12-19T12:56:07.960Z"
+    "updatedAt": "2026-12-20T13:01:01.239Z"
   },
   {
     "id": "kim-exchange",
@@ -131,21 +131,21 @@
       "Mode"
     ],
     "marketCount": 2,
-    "volume30dUsd": 147806,
-    "fees30dUsd": 315.58,
-    "feeToVolume30dPct": 0.213509600422175,
-    "weightedChange7dPct": 19.478945374342043,
+    "volume30dUsd": 148607,
+    "fees30dUsd": 315.45000000000005,
+    "feeToVolume30dPct": 0.2122712927385655,
+    "weightedChange7dPct": 125.25691481558742,
     "strongMarkets": 0,
-    "watchMarkets": 2,
-    "atRiskMarkets": 0,
-    "score": 55,
+    "watchMarkets": 0,
+    "atRiskMarkets": 2,
+    "score": 54,
     "confidence": 75,
     "status": "Monitor",
     "sourceUrls": [
       "https://defillama.com/protocol/kim-exchange-v3",
       "https://defillama.com/protocol/kim-exchange-v2"
     ],
-    "updatedAt": "2026-12-19T12:56:07.960Z"
+    "updatedAt": "2026-12-20T13:01:01.239Z"
   },
   {
     "id": "sushiswap",
@@ -155,19 +155,19 @@
       "OP Mainnet"
     ],
     "marketCount": 1,
-    "volume30dUsd": 2142377,
-    "fees30dUsd": 424.89,
-    "feeToVolume30dPct": 0.01983264383439516,
-    "weightedChange7dPct": 12.13,
+    "volume30dUsd": 2116014,
+    "fees30dUsd": 430.09000000000003,
+    "feeToVolume30dPct": 0.020325479888129286,
+    "weightedChange7dPct": -57.51,
     "strongMarkets": 0,
-    "watchMarkets": 1,
-    "atRiskMarkets": 0,
-    "score": 50,
+    "watchMarkets": 0,
+    "atRiskMarkets": 1,
+    "score": 40,
     "confidence": 55,
-    "status": "Monitor",
+    "status": "Low signal",
     "sourceUrls": [
       "https://defillama.com/protocol/sushiswap-v3"
     ],
-    "updatedAt": "2026-12-19T12:56:07.960Z"
+    "updatedAt": "2026-12-20T13:01:01.239Z"
   }
 ]
