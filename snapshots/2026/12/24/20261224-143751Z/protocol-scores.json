@@ -1,0 +1,173 @@
+[
+  {
+    "id": "uniswap",
+    "name": "Uniswap",
+    "segment": "Core Superchain liquidity venue",
+    "networks": [
+      "Base",
+      "OP Mainnet",
+      "Unichain",
+      "Zora"
+    ],
+    "marketCount": 9,
+    "volume30dUsd": 9055379260.74,
+    "fees30dUsd": 14885110.34,
+    "feeToVolume30dPct": 0.16437865175382613,
+    "weightedChange7dPct": -41.48589268779897,
+    "strongMarkets": 1,
+    "watchMarkets": 4,
+    "atRiskMarkets": 4,
+    "score": 79,
+    "confidence": 100,
+    "status": "Ready for report",
+    "sourceUrls": [
+      "https://defillama.com/protocol/uniswap-v3",
+      "https://defillama.com/protocol/uniswap-v4",
+      "https://defillama.com/protocol/uniswap-v2"
+    ],
+    "updatedAt": "2026-12-24T14:37:51.973Z"
+  },
+  {
+    "id": "pancakeswap",
+    "name": "PancakeSwap",
+    "segment": "Cross-chain DEX",
+    "networks": [
+      "Base"
+    ],
+    "marketCount": 1,
+    "volume30dUsd": 2111228647,
+    "fees30dUsd": 314396,
+    "feeToVolume30dPct": 0.014891613016276015,
+    "weightedChange7dPct": -2.34,
+    "strongMarkets": 1,
+    "watchMarkets": 0,
+    "atRiskMarkets": 0,
+    "score": 67,
+    "confidence": 55,
+    "status": "Monitor",
+    "sourceUrls": [
+      "https://defillama.com/protocol/pancakeswap-amm-v3"
+    ],
+    "updatedAt": "2026-12-24T14:37:51.973Z"
+  },
+  {
+    "id": "balancer",
+    "name": "Balancer",
+    "segment": "Managed liquidity venue",
+    "networks": [
+      "OP Mainnet"
+    ],
+    "marketCount": 1,
+    "volume30dUsd": 12280143,
+    "fees30dUsd": 10430.400000000001,
+    "feeToVolume30dPct": 0.08493712166055396,
+    "weightedChange7dPct": 157.76,
+    "strongMarkets": 0,
+    "watchMarkets": 1,
+    "atRiskMarkets": 0,
+    "score": 66,
+    "confidence": 55,
+    "status": "Monitor",
+    "sourceUrls": [
+      "https://defillama.com/protocol/balancer-v2"
+    ],
+    "updatedAt": "2026-12-24T14:37:51.973Z"
+  },
+  {
+    "id": "velodrome",
+    "name": "Velodrome",
+    "segment": "OP-aligned liquidity hub",
+    "networks": [
+      "Mode",
+      "OP Mainnet",
+      "Unichain"
+    ],
+    "marketCount": 4,
+    "volume30dUsd": 11236565.38,
+    "fees30dUsd": 8280.050000000003,
+    "feeToVolume30dPct": 0.07368844233076498,
+    "weightedChange7dPct": -32.29935899332613,
+    "strongMarkets": 0,
+    "watchMarkets": 1,
+    "atRiskMarkets": 3,
+    "score": 64,
+    "confidence": 100,
+    "status": "Monitor",
+    "sourceUrls": [
+      "https://defillama.com/protocol/velodrome-v3",
+      "https://defillama.com/protocol/velodrome-v2"
+    ],
+    "updatedAt": "2026-12-24T14:37:51.973Z"
+  },
+  {
+    "id": "aerodrome",
+    "name": "Aerodrome",
+    "segment": "Base liquidity hub",
+    "networks": [
+      "Base"
+    ],
+    "marketCount": 1,
+    "volume30dUsd": 1515453767,
+    "fees30dUsd": 573371,
+    "feeToVolume30dPct": 0.03783493845114445,
+    "weightedChange7dPct": -26.16,
+    "strongMarkets": 0,
+    "watchMarkets": 1,
+    "atRiskMarkets": 0,
+    "score": 61,
+    "confidence": 55,
+    "status": "Monitor",
+    "sourceUrls": [
+      "https://defillama.com/protocol/aerodrome-slipstream"
+    ],
+    "updatedAt": "2026-12-24T14:37:51.973Z"
+  },
+  {
+    "id": "kim-exchange",
+    "name": "KIM Exchange",
+    "segment": "Mode-native DEX",
+    "networks": [
+      "Mode"
+    ],
+    "marketCount": 2,
+    "volume30dUsd": 161606,
+    "fees30dUsd": 448.09,
+    "feeToVolume30dPct": 0.27727312104748586,
+    "weightedChange7dPct": 466.51945682709805,
+    "strongMarkets": 0,
+    "watchMarkets": 2,
+    "atRiskMarkets": 0,
+    "score": 57,
+    "confidence": 75,
+    "status": "Monitor",
+    "sourceUrls": [
+      "https://defillama.com/protocol/kim-exchange-v3",
+      "https://defillama.com/protocol/kim-exchange-v2"
+    ],
+    "updatedAt": "2026-12-24T14:37:51.973Z"
+  },
+  {
+    "id": "curve",
+    "name": "Curve",
+    "segment": "Stable liquidity venue",
+    "networks": [
+      "OP Mainnet",
+      "Unichain"
+    ],
+    "marketCount": 2,
+    "volume30dUsd": 7168995.19,
+    "fees30dUsd": 1974.54,
+    "feeToVolume30dPct": 0.027542772001776163,
+    "weightedChange7dPct": -28.990000000000002,
+    "strongMarkets": 0,
+    "watchMarkets": 1,
+    "atRiskMarkets": 1,
+    "score": 50,
+    "confidence": 67,
+    "status": "Monitor",
+    "sourceUrls": [
+      "https://defillama.com/protocol/curve-dex"
+    ],
+    "updatedAt": "2026-12-24T14:37:51.973Z"
+  }
+]
