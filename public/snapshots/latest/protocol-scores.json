@@ -10,14 +10,14 @@
       "Zora"
     ],
     "marketCount": 9,
-    "volume30dUsd": 9005871262.75,
-    "fees30dUsd": 15988936.01,
-    "feeToVolume30dPct": 0.17753902474859137,
-    "weightedChange7dPct": -29.889026466629048,
-    "strongMarkets": 0,
-    "watchMarkets": 7,
-    "atRiskMarkets": 2,
-    "score": 79,
+    "volume30dUsd": 9077174197.869999,
+    "fees30dUsd": 16420566.36,
+    "feeToVolume30dPct": 0.1808995399014504,
+    "weightedChange7dPct": -18.424703955369342,
+    "strongMarkets": 2,
+    "watchMarkets": 3,
+    "atRiskMarkets": 4,
+    "score": 82,
     "confidence": 100,
     "status": "Ready for report",
     "sourceUrls": [
@@ -25,7 +25,30 @@
       "https://defillama.com/protocol/uniswap-v4",
       "https://defillama.com/protocol/uniswap-v2"
     ],
-    "updatedAt": "2026-12-28T17:28:53.276Z"
+    "updatedAt": "2026-12-29T15:36:16.160Z"
+  },
+  {
+    "id": "pancakeswap",
+    "name": "PancakeSwap",
+    "segment": "Cross-chain DEX",
+    "networks": [
+      "Base"
+    ],
+    "marketCount": 1,
+    "volume30dUsd": 1931659855,
+    "fees30dUsd": 292389,
+    "feeToVolume30dPct": 0.015136671150625534,
+    "weightedChange7dPct": -1.25,
+    "strongMarkets": 1,
+    "watchMarkets": 0,
+    "atRiskMarkets": 0,
+    "score": 67,
+    "confidence": 55,
+    "status": "Monitor",
+    "sourceUrls": [
+      "https://defillama.com/protocol/pancakeswap-amm-v3"
+    ],
+    "updatedAt": "2026-12-29T15:36:16.160Z"
   },
   {
     "id": "velodrome",
@@ -37,10 +60,10 @@
       "Unichain"
     ],
     "marketCount": 4,
-    "volume30dUsd": 10770114,
-    "fees30dUsd": 7653.680000000001,
-    "feeToVolume30dPct": 0.0710640574463743,
-    "weightedChange7dPct": -26.713239216557966,
+    "volume30dUsd": 10772037.27,
+    "fees30dUsd": 7540.320000000001,
+    "feeToVolume30dPct": 0.06999901514451408,
+    "weightedChange7dPct": -43.92300524034484,
     "strongMarkets": 0,
     "watchMarkets": 2,
     "atRiskMarkets": 2,
@@ -51,30 +74,7 @@
       "https://defillama.com/protocol/velodrome-v3",
       "https://defillama.com/protocol/velodrome-v2"
     ],
-    "updatedAt": "2026-12-28T17:28:53.276Z"
-  },
-  {
-    "id": "pancakeswap",
-    "name": "PancakeSwap",
-    "segment": "Cross-chain DEX",
-    "networks": [
-      "Base"
-    ],
-    "marketCount": 1,
-    "volume30dUsd": 1915878297,
-    "fees30dUsd": 290403,
-    "feeToVolume30dPct": 0.015157695582998716,
-    "weightedChange7dPct": -24.2,
-    "strongMarkets": 0,
-    "watchMarkets": 1,
-    "atRiskMarkets": 0,
-    "score": 62,
-    "confidence": 55,
-    "status": "Monitor",
-    "sourceUrls": [
-      "https://defillama.com/protocol/pancakeswap-amm-v3"
-    ],
-    "updatedAt": "2026-12-28T17:28:53.276Z"
+    "updatedAt": "2026-12-29T15:36:16.160Z"
   },
   {
     "id": "aerodrome",
@@ -84,10 +84,10 @@
       "Base"
     ],
     "marketCount": 1,
-    "volume30dUsd": 1162793737,
-    "fees30dUsd": 522435,
-    "feeToVolume30dPct": 0.044929292562916515,
-    "weightedChange7dPct": -28.8,
+    "volume30dUsd": 1102776312,
+    "fees30dUsd": 518182,
+    "feeToVolume30dPct": 0.04698885842589626,
+    "weightedChange7dPct": -30.8,
     "strongMarkets": 0,
     "watchMarkets": 1,
     "atRiskMarkets": 0,
@@ -97,7 +97,7 @@
     "sourceUrls": [
       "https://defillama.com/protocol/aerodrome-slipstream"
     ],
-    "updatedAt": "2026-12-28T17:28:53.276Z"
+    "updatedAt": "2026-12-29T15:36:16.160Z"
   },
   {
     "id": "curve",
@@ -108,43 +108,20 @@
       "Unichain"
     ],
     "marketCount": 2,
-    "volume30dUsd": 7057416.28,
-    "fees30dUsd": 1939.39,
-    "feeToVolume30dPct": 0.02748017012254235,
-    "weightedChange7dPct": 8.86832963748597,
+    "volume30dUsd": 7052754.66,
+    "fees30dUsd": 1887.37,
+    "feeToVolume30dPct": 0.026760749394903804,
+    "weightedChange7dPct": -5.27,
     "strongMarkets": 0,
     "watchMarkets": 1,
     "atRiskMarkets": 1,
-    "score": 59,
-    "confidence": 75,
+    "score": 56,
+    "confidence": 67,
     "status": "Monitor",
     "sourceUrls": [
       "https://defillama.com/protocol/curve-dex"
     ],
-    "updatedAt": "2026-12-28T17:28:53.276Z"
-  },
-  {
-    "id": "sushiswap",
-    "name": "SushiSwap",
-    "segment": "Cross-chain DEX",
-    "networks": [
-      "OP Mainnet"
-    ],
-    "marketCount": 1,
-    "volume30dUsd": 1807007,
-    "fees30dUsd": 382.58000000000004,
-    "feeToVolume30dPct": 0.02117202645036793,
-    "weightedChange7dPct": 199.47999999999996,
-    "strongMarkets": 0,
-    "watchMarkets": 1,
-    "atRiskMarkets": 0,
-    "score": 52,
-    "confidence": 55,
-    "status": "Monitor",
-    "sourceUrls": [
-      "https://defillama.com/protocol/sushiswap-v3"
-    ],
-    "updatedAt": "2026-12-28T17:28:53.276Z"
+    "updatedAt": "2026-12-29T15:36:16.160Z"
   },
   {
     "id": "kim-exchange",
@@ -154,20 +131,43 @@
       "Mode"
     ],
     "marketCount": 2,
-    "volume30dUsd": 163580,
-    "fees30dUsd": 451.81000000000006,
-    "feeToVolume30dPct": 0.27620124709622207,
-    "weightedChange7dPct": -81.13417960630885,
+    "volume30dUsd": 164829,
+    "fees30dUsd": 473.03000000000003,
+    "feeToVolume30dPct": 0.28698226647009933,
+    "weightedChange7dPct": 19.494485072408377,
     "strongMarkets": 0,
-    "watchMarkets": 0,
-    "atRiskMarkets": 2,
-    "score": 43,
+    "watchMarkets": 1,
+    "atRiskMarkets": 1,
+    "score": 53,
     "confidence": 75,
-    "status": "Low signal",
+    "status": "Monitor",
     "sourceUrls": [
       "https://defillama.com/protocol/kim-exchange-v3",
       "https://defillama.com/protocol/kim-exchange-v2"
     ],
-    "updatedAt": "2026-12-28T17:28:53.276Z"
+    "updatedAt": "2026-12-29T15:36:16.160Z"
+  },
+  {
+    "id": "sushiswap",
+    "name": "SushiSwap",
+    "segment": "Cross-chain DEX",
+    "networks": [
+      "OP Mainnet"
+    ],
+    "marketCount": 1,
+    "volume30dUsd": 1795476,
+    "fees30dUsd": 380.90999999999997,
+    "feeToVolume30dPct": 0.02121498700066166,
+    "weightedChange7dPct": -40.23,
+    "strongMarkets": 0,
+    "watchMarkets": 1,
+    "atRiskMarkets": 0,
+    "score": 42,
+    "confidence": 55,
+    "status": "Low signal",
+    "sourceUrls": [
+      "https://defillama.com/protocol/sushiswap-v3"
+    ],
+    "updatedAt": "2026-12-29T15:36:16.160Z"
   }
 ]
